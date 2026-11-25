@@ -180,7 +180,8 @@ while running:
         
     # old_plat_x = [plat.x for plat in platforms]
     old_plat_y = [plat.y for plat in platforms]
-    platforms_speeds = move_platforms_y(platforms, platforms_speeds_y, platforms_ranges_y)
+    # platforms_speeds = move_platforms_y(platforms, platforms_speeds_y, platforms_ranges_y)
+    move_platforms_y(platforms, platforms_speeds_y, platforms_ranges_y)
     # if standing_on != -1:
     #     player_x += platforms[standing_on].x - old_plat_x[standing_on]
 
