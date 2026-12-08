@@ -10,7 +10,7 @@ player_x = 60
 player_y = 515
 player_w = 25
 player_h = 40
-speed = 5
+speed = 2
 
 
 # แรงโน้มถ่วงการกระโดด
@@ -23,16 +23,22 @@ GROUND_Y = 600
 MAX_JUMPS = 2
 
 platforms_x = [
-    pygame.Rect(400, 400,200, 30), 
+    # pygame.Rect(400, 400,174 , 32),
+    pygame.Rect(137, 456,174 , 32),
+    pygame.Rect(411, 380,174 , 32), 
+    pygame.Rect(138, 248,174 , 32), 
+    pygame.Rect(800, 110,158 , 490), 
 ]
 platforms_y = [
     pygame.Rect(100, 400, 200, 30), 
 ]
-platforms_speeds_x = [3, 8, 8,0]
-platforms_ranges_x = [(100, 550), (100, 550), (750, 750),(750, 750)]
+platforms_speeds_x = [3,3,3,3]
+platforms_ranges_x = [(137,800),(411,591),(138,800),(800,1200)]
+# platforms_ranges_x = [(137,800), (0,0), (0,0), (0,0)]
 
-platforms_speeds_y = [3, 8, 8,0]
-platforms_ranges_y = [(100, 550), (100, 550), (750, 750),(750, 750)]
+platforms_speeds_y = [0]
+# platforms_ranges_y = [0]
+platforms_ranges_y = [(0,0)]
 
 all_platforms = platforms_x + platforms_y
 
